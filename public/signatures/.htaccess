@@ -1,0 +1,10 @@
+<IfModule mod_negotiation.c>
+    Options -MultiViews -Indexes
+</IfModule>
+
+# Public assets for email signatures:
+# - These files must be reachable without auth for email clients to load them.
+<IfModule mod_authz_core.c>
+    Require all granted
+</IfModule>
+
